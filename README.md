@@ -11,36 +11,34 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. In Fusion 360, create a sketch on the top plane and draw the U-profile base (Sketch1): 94 mm long, 40 mm wide, with an 18 mm slot.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+   ![Fusion 360 U-profile base sketch](images/base-sketch.png)
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Create a second sketch on the right end face and draw a boss circle with an 18 mm diameter.
+3. Extrude Sketch2 one side by 32 mm and set the operation to **Join**.
+4. Confirm that the cylindrical boss is joined to the clevis body.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+   ![Fusion 360 model with the cylindrical boss joined](images/boss-added.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Create a sketch with a circle and line reference geometry to position the hole on the front/side layout.
+6. Use the Hole tool to cut a 15 mm diameter through-hole across both prongs, with a 55 mm distance.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+   ![Fusion 360 through-hole placement and settings](images/hole-placement.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Confirm that the through-hole passes cleanly through both prongs.
+8. Apply a 16 mm radius (R16) fillet to the two outer prong corner edges.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+   ![Fusion 360 fillet settings for the two prong edges](images/fillet-setup.png)
 
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+9. Confirm that both outer prong ends are rounded.
+10. Create a drawing using **Design > Drawing**. Add the base and projected orthographic views, an isometric view, and dimensions to the drawing sheet.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+![Completed Fusion 360 clevis model with boss, through-hole, and rounded prongs](images/finished-model.png)
 
 ## RESULT:
-Thus, 3D model is created from orthographic projection.
+Thus, Experiment 3.1 has been completed successfully. The 3D model was created from the given orthographic projection, and its dimensioned orthographic and isometric drawing views were prepared.
