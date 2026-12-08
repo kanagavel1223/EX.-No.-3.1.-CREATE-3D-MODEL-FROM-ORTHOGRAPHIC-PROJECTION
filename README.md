@@ -32,13 +32,18 @@ To create a 3D model from given orthographic projection.
    ![Fusion 360 fillet settings for the two prong edges](images/fillet-setup.png)
 
 9. Confirm that both outer prong ends are rounded.
+    
+  <img width="1917" height="947" alt="Screenshot 2026-11-15 171932" src="https://github.com/user-attachments/assets/6aef7c5e-786a-4ac3-8f4e-8ef7dd310863" />
+  
 10. Create a drawing using **Design > Drawing**. Add the base and projected orthographic views, an isometric view, and dimensions to the drawing sheet.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
-![Completed Fusion 360 clevis model with boss, through-hole, and rounded prongs](images/finished-model.png)
+
+<img width="1456" height="890" alt="Screenshot 2026-11-15 174009" src="https://github.com/user-attachments/assets/837a3228-559a-4c90-bc68-0e9dae5aee70" />
+
 
 ## RESULT:
 Thus, Experiment 3.1 has been completed successfully. The 3D model was created from the given orthographic projection, and its dimensioned orthographic and isometric drawing views were prepared.
